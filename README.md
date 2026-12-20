@@ -147,5 +147,4 @@ let audio = try inference.generateWithVoiceCache(tokenIds: tokenIds, maxSpeechTo
 
 ## License
 
-MIT. See `LICENSE`.  
-Model weights and voice caches are covered by their respective upstream licenses.
+[MITNC-1.0](LICENSE) applies only to original code and documentation by Anchen Li. Other contributors’ work retains its original MIT terms. Model weights and voice caches are excluded. Third-party materials remain subject to their own terms. See [LICENSE-MIT](LICENSE-MIT) for the original MIT terms and notices.
